@@ -1,0 +1,250 @@
+[
+  {
+    "id": "NA-001",
+    "name": "Handstop compacto",
+    "category": "Grips y handstops",
+    "description": "Handstop de perfil compacto, orientado a personalización estética. Medidas y compatibilidad por confirmar.",
+    "images": [],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-002",
+    "name": "Grip de empuñadura",
+    "category": "Grips y handstops",
+    "description": "Empuñadura texturizada. Variantes de diseño y compatibilidad pendientes de confirmar.",
+    "images": [
+      "assets/IMG_7245.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-003",
+    "name": "Marco de base de cargador",
+    "category": "Accesorios 3D",
+    "description": "Pieza de contorno rectangular para personalización. Comprobar dimensiones y ajuste antes de usar.",
+    "images": [
+      "assets/IMG_7251.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-004",
+    "name": "Pieza frontal modular",
+    "category": "Accesorios 3D",
+    "description": "Conjunto de piezas pequeñas con acabado texturizado. Características pendientes de ampliar.",
+    "images": [
+      "assets/IMG_7240.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-005",
+    "name": "Accesorio cilíndrico arena · corto",
+    "category": "Accesorios 3D",
+    "description": "Diseño cilíndrico de acabado arena. Uso decorativo y medidas por confirmar.",
+    "images": [
+      "assets/IMG_7479.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-006",
+    "name": "Accesorio cilíndrico arena · estriado",
+    "category": "Accesorios 3D",
+    "description": "Variante cilíndrica estriada con acabado arena. Consulta detalles de cada versión.",
+    "images": [
+      "assets/IMG_7484.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-007",
+    "name": "Accesorio cilíndrico negro · compacto",
+    "category": "Accesorios 3D",
+    "description": "Pieza cilíndrica compacta con relieve exterior. Información adicional pendiente.",
+    "images": [
+      "assets/IMG_7488.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-008",
+    "name": "Accesorio cilíndrico azul",
+    "category": "Accesorios 3D",
+    "description": "Modelo cilíndrico en acabado azul para recreación visual. Consultar variantes.",
+    "images": [
+      "assets/IMG_7491.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-009",
+    "name": "Accesorio cilíndrico negro · modular",
+    "category": "Accesorios 3D",
+    "description": "Cuerpo cilíndrico de varias piezas, destinado a exhibición o personalización estética.",
+    "images": [
+      "assets/IMG_7495.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-010",
+    "name": "Accesorio cilíndrico negro · cónico",
+    "category": "Accesorios 3D",
+    "description": "Pieza de perfil cónico en acabado negro. Dimensiones pendientes de completar.",
+    "images": [
+      "assets/IMG_7500.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-011",
+    "name": "Accesorio tubular bicolor",
+    "category": "Accesorios 3D",
+    "description": "Cuerpo tubular de dos tonos documentado en distintas vistas fotográficas.",
+    "images": [
+      "assets/IMG_7267.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-012",
+    "name": "Parche metálico · lámina técnica",
+    "category": "Parches grabados",
+    "description": "Diseño de placa grabada con motivos gráficos. Material y opciones por confirmar.",
+    "images": [
+      "assets/IMG_7260.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-013",
+    "name": "Parches y placas personalizadas",
+    "category": "Parches grabados",
+    "description": "Selección de placas grabadas con diferentes motivos. Consultar disponibilidad.",
+    "images": [
+      "assets/IMG_7506.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-014",
+    "name": "Accesorio de sujeción textil",
+    "category": "Accesorios textiles",
+    "description": "Accesorio de cinta y cordón de tono arena. Especificaciones por completar.",
+    "images": [],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-015",
+    "name": "Pieza decorativa angular · camuflaje",
+    "category": "Accesorios 3D",
+    "description": "Pieza de perfil angular con acabado multicolor. Uso y compatibilidad por confirmar.",
+    "images": [
+      "assets/IMG_7272.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-016",
+    "name": "Pieza decorativa angular · oscura",
+    "category": "Accesorios 3D",
+    "description": "Variante angular con acabado oscuro y relieve visible.",
+    "images": [
+      "assets/IMG_7235.JPG"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-017",
+    "name": "Pieza estilizada de exhibición",
+    "category": "Accesorios 3D",
+    "description": "Objeto de perfil curvo, orientado a coleccionismo y fotografía; sin función de corte.",
+    "images": [
+      "assets/prod-01616.jpg"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-018",
+    "name": "Inserto texturizado en tres piezas",
+    "category": "Accesorios 3D",
+    "description": "Conjunto de insertos de superficie rugosa para proyectos de personalización.",
+    "images": [
+      "assets/prod-01624.jpg"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-019",
+    "name": "Base compacta de accesorio",
+    "category": "Accesorios 3D",
+    "description": "Componente compacto de geometría rectangular. Medidas y uso por confirmar.",
+    "images": [
+      "assets/prod-01628.jpg"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-020",
+    "name": "Pieza angular acabado envejecido",
+    "category": "Accesorios 3D",
+    "description": "Diseño angular de apariencia envejecida con relieve y detalles de color.",
+    "images": [
+      "assets/prod-01630.jpg"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  },
+  {
+    "id": "NA-021",
+    "name": "Pieza cilíndrica acabado envejecido",
+    "category": "Accesorios 3D",
+    "description": "Componente pequeño con textura de aspecto envejecido. Características por completar.",
+    "images": [
+      "assets/prod-01633.jpg"
+    ],
+    "availability": "consultar",
+    "vinted_url": "",
+    "details": ""
+  }
+]
