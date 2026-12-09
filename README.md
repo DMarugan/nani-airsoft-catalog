@@ -1,19 +1,23 @@
 # NANI AIRSOFT · Catálogo visual
 
-Catálogo estático para GitHub Pages, sin precios. 21 fichas, 19 fotografías principales publicadas directamente en GitHub. Dos imágenes adicionales están pendientes de transferencia; aparecen en el catálogo PDF entregado por separado.
+Catálogo actualizado el 9 de diciembre de 2026 desde las subcarpetas de Google Drive **Tienda Airsoft**.
 
-## Editar productos
+## Contenido
+- 14 referencias agrupadas en 8 categorías, con 79 fotografías.
+- Filtros, búsqueda y miniaturas navegables en cada ficha.
+- Fotografías cargadas por URL de miniatura de Google Drive, sin subir las fotos al repositorio.
+- Clic sobre la imagen principal para abrir su fichero original en Google Drive.
+- Sin precios ni disponibilidad inventados; enlaces Vinted vacíos hasta disponer de URLs reales.
 
-Modifica `products.json`: `name`, `category`, `description`, `details`, `availability` y `vinted_url`. Las referencias `id` deben mantenerse. Para añadir una foto, súbela a `assets/` y edita el array `images`. Los datos son borradores que deben revisarse antes de presentarlos como especificaciones confirmadas.
+## Importante: permisos Drive
+Las URLs de las imágenes **no saltan los permisos de Google Drive**. Si las fotos son privadas, las visitas públicas de GitHub Pages pueden ver imágenes rotas. Antes de compartir la web, conceder acceso de lectura mediante enlace a cada archivo que se quiera mostrar públicamente. No modificar permisos sin autorización.
 
-## Publicar
+## Publicación GitHub Pages
+Repositorio: https://github.com/DMarugan/nani-airsoft-catalog
 
-En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save**. URL prevista: https://dmarugan.github.io/nani-airsoft-catalog/ . La activación de Pages se hace en ajustes y no está garantizada hasta verificar el sitio.
+Configuración prevista: **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)**.
 
-## Instagram / PDF
+URL esperada, pendiente de verificar en el navegador público: https://dmarugan.github.io/nani-airsoft-catalog/
 
-La plantilla editable está en `instagram/story_template.svg` (1080 × 1920). El PDF completo y las 21 historias en PNG se entregaron en el chat como descargas independientes.
-
-## Vinted
-
-No se han creado anuncios. Solo se mostrarán enlaces auténticos incluidos manualmente en `vinted_url`, siempre que sean publicaciones admitidas por la plataforma.
+## Historias de Instagram
+Las ocho portadas para categorías y ocho historias verticales se entregan en un ZIP del chat. Publicar las historias desde Instagram y añadirlas a sus secciones de Destacadas manualmente; la actualización del repositorio no las sube a Instagram.
