@@ -22,7 +22,7 @@ function render(){
   const foot=el('div','availability');
   const view=el('a','', 'VER FOTO ORIGINAL ↗');view.href=original(0);view.dataset.photoLink='1';view.target='_blank';view.rel='noopener noreferrer';foot.append(view);foot.append(document.createTextNode('  ·  '));
   if(p.vinted_url&&/^https:\/\/(www\.)?vinted\./i.test(p.vinted_url)){const a=el('a','', 'VER EN VINTED ↗');a.href=p.vinted_url;a.target='_blank';a.rel='noopener noreferrer';foot.append(a)}
-  else foot.textContent='DISPONIBILIDAD: CONSULTAR POR INSTAGRAM';
+  else foot.append(document.createTextNode('DISPONIBILIDAD: CONSULTAR POR INSTAGRAM'));
   body.append(foot);article.append(body);root.append(article);
  }
 }
