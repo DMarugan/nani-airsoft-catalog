@@ -3,12 +3,12 @@
     "id": "NA-001",
     "category": "Handstops",
     "name": "TigerClaw",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto TigerClaw. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1JbcH9KvCXtWS8rfQrwCe5sZZcc_Bwcky&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1-71lHv4MF2sorTe0AD0TTT_EfDTWN9UW&sz=w1200",
-      "https://drive.google.com/thumbnail?id=15KQVSoo2z8piqt3R-80QxsXj0nqrACAp&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1ZfNTcIyqu2zuXsNwcA7dNRb4G8Nq6Q1m&sz=w1200"
+      "assets/studio/TigerClaw_01.jpg",
+      "assets/studio/TigerClaw_02.jpg",
+      "assets/studio/TigerClaw_03.jpg",
+      "assets/studio/TigerClaw_04.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1JbcH9KvCXtWS8rfQrwCe5sZZcc_Bwcky/view",
@@ -18,35 +18,43 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1JbcH9KvCXtWS8rfQrwCe5sZZcc_Bwcky&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1-71lHv4MF2sorTe0AD0TTT_EfDTWN9UW&sz=w1200",
+      "https://drive.google.com/thumbnail?id=15KQVSoo2z8piqt3R-80QxsXj0nqrACAp&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1ZfNTcIyqu2zuXsNwcA7dNRb4G8Nq6Q1m&sz=w1200"
+    ]
   },
   {
     "id": "NA-002",
     "category": "Magwells",
     "name": "HRF MWS",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto HRF MWS. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1CEvV9305LnY5wgxx9e69dmcfXaFDCbWj&sz=w1200"
+      "assets/studio/HRF-MWS_01.jpg",
+      "assets/studio/HRF-MWS_02.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB/view",
-      "https://drive.google.com/file/d/1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn/view",
-      "https://drive.google.com/file/d/1CEvV9305LnY5wgxx9e69dmcfXaFDCbWj/view"
+      "https://drive.google.com/file/d/1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn&sz=w1200"
+    ]
   },
   {
     "id": "NA-003",
     "category": "Silenciadores",
     "name": "HUXWRX",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto HUXWRX. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1wwHmtq33_Wyl__Ozx6uSxK87Vy3SN5h6&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1bBwj5Iwrkn20ROvj6GSAL3U6OQecVRee&sz=w1200"
+      "assets/studio/HUXWRX_01.jpg",
+      "assets/studio/HUXWRX_02.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1wwHmtq33_Wyl__Ozx6uSxK87Vy3SN5h6/view",
@@ -54,39 +62,46 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1wwHmtq33_Wyl__Ozx6uSxK87Vy3SN5h6&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1bBwj5Iwrkn20ROvj6GSAL3U6OQecVRee&sz=w1200"
+    ]
   },
   {
     "id": "NA-004",
     "category": "Silenciadores",
     "name": "SIGX",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto SIGX. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1VL6jhecyKVbNtBGSX-ujL8s6JpORM76Q&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1w2kx_tYcDa6o3Shejy8IivzplbalNr2P&sz=w1200",
-      "https://drive.google.com/thumbnail?id=191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1dHDZddXRm4XdIXuOITl-cicXSV1oRLX-&sz=w1200"
+      "assets/studio/SIGX_01.jpg",
+      "assets/studio/SIGX_02.jpg",
+      "assets/studio/SIGX_03.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1VL6jhecyKVbNtBGSX-ujL8s6JpORM76Q/view",
       "https://drive.google.com/file/d/1w2kx_tYcDa6o3Shejy8IivzplbalNr2P/view",
-      "https://drive.google.com/file/d/191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm/view",
-      "https://drive.google.com/file/d/1dHDZddXRm4XdIXuOITl-cicXSV1oRLX-/view"
+      "https://drive.google.com/file/d/191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1VL6jhecyKVbNtBGSX-ujL8s6JpORM76Q&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1w2kx_tYcDa6o3Shejy8IivzplbalNr2P&sz=w1200",
+      "https://drive.google.com/thumbnail?id=191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm&sz=w1200"
+    ]
   },
   {
     "id": "NA-005",
     "category": "Silenciadores",
     "name": "KAC",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto KAC. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1G65EEsYc2gVC2gBr5b38TvfGFBITe4Jx&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1Anh7CA6-Z1oiFwHLUKz-MpLjSBuVJFRI&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1F8cXzd-8CrJhIZZolLop3sl0Ze496XGf&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1TAuptpWc5mkSI3FiJqnpjJVH-8K3XZSV&sz=w1200"
+      "assets/studio/KAC_01.jpg",
+      "assets/studio/KAC_02.jpg",
+      "assets/studio/KAC_03.jpg",
+      "assets/studio/KAC_04.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1G65EEsYc2gVC2gBr5b38TvfGFBITe4Jx/view",
@@ -96,17 +111,23 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1G65EEsYc2gVC2gBr5b38TvfGFBITe4Jx&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Anh7CA6-Z1oiFwHLUKz-MpLjSBuVJFRI&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1F8cXzd-8CrJhIZZolLop3sl0Ze496XGf&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1TAuptpWc5mkSI3FiJqnpjJVH-8K3XZSV&sz=w1200"
+    ]
   },
   {
     "id": "NA-006",
     "category": "Silenciadores",
     "name": "MantaSleeve",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto MantaSleeve. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1_gzE7rWci3XWZ4c_kSO3KJ-iiqcQc5ag&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1vwE9J5anxL0lU9XsuIM5wFDrpe1a5Jkn&sz=w1200",
-      "https://drive.google.com/thumbnail?id=143HBA0s4GskfGh3fdJyUIuh_T7Jwl33z&sz=w1200"
+      "assets/studio/MantaSleeve_01.jpg",
+      "assets/studio/MantaSleeve_02.jpg",
+      "assets/studio/MantaSleeve_03.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1_gzE7rWci3XWZ4c_kSO3KJ-iiqcQc5ag/view",
@@ -115,17 +136,22 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1_gzE7rWci3XWZ4c_kSO3KJ-iiqcQc5ag&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1vwE9J5anxL0lU9XsuIM5wFDrpe1a5Jkn&sz=w1200",
+      "https://drive.google.com/thumbnail?id=143HBA0s4GskfGh3fdJyUIuh_T7Jwl33z&sz=w1200"
+    ]
   },
   {
     "id": "NA-007",
     "category": "Silenciadores",
     "name": "BlueCan",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto BlueCan. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1y8TpNRmBfL9xz9si-sxguA2_siUufkDz&sz=w1200",
-      "https://drive.google.com/thumbnail?id=12Z15QWWqDsYQ8Ovjk_ncUFQRFNRCl5Ov&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1Q8JtuGt4J0O1Ce0wS-f6qDnlJgL2R0H6&sz=w1200"
+      "assets/studio/BlueCan_01.jpg",
+      "assets/studio/BlueCan_02.jpg",
+      "assets/studio/BlueCan_03.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1y8TpNRmBfL9xz9si-sxguA2_siUufkDz/view",
@@ -134,16 +160,21 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1y8TpNRmBfL9xz9si-sxguA2_siUufkDz&sz=w1200",
+      "https://drive.google.com/thumbnail?id=12Z15QWWqDsYQ8Ovjk_ncUFQRFNRCl5Ov&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Q8JtuGt4J0O1Ce0wS-f6qDnlJgL2R0H6&sz=w1200"
+    ]
   },
   {
     "id": "NA-008",
     "category": "Silenciadores",
     "name": "MonsterCan",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto MonsterCan. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1oRnCarUoSWqmt-dUs-Uqya1Up7-MEtOw&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1MSxoklMdRXlMhx4EhATK9oJm_0lTHOak&sz=w1200"
+      "assets/studio/MonsterCan_01.jpg",
+      "assets/studio/MonsterCan_02.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1oRnCarUoSWqmt-dUs-Uqya1Up7-MEtOw/view",
@@ -151,17 +182,21 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1oRnCarUoSWqmt-dUs-Uqya1Up7-MEtOw&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1MSxoklMdRXlMhx4EhATK9oJm_0lTHOak&sz=w1200"
+    ]
   },
   {
     "id": "NA-009",
     "category": "Pistolete",
     "name": "Pistolete",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto Pistolete. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=10uNcL-DjiA739XuKjxbazq6pJ-Wr67rW&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1linDsBPhlpV2BbP7rtyBWj-hI7oRbT_s&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1yXRktk0XuV5Z2_3AGVJpq8WmT1pmyY1G&sz=w1200"
+      "assets/studio/Pistolete_01.jpg",
+      "assets/studio/Pistolete_02.jpg",
+      "assets/studio/Pistolete_03.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/10uNcL-DjiA739XuKjxbazq6pJ-Wr67rW/view",
@@ -170,18 +205,23 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=10uNcL-DjiA739XuKjxbazq6pJ-Wr67rW&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1linDsBPhlpV2BbP7rtyBWj-hI7oRbT_s&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1yXRktk0XuV5Z2_3AGVJpq8WmT1pmyY1G&sz=w1200"
+    ]
   },
   {
     "id": "NA-010",
     "category": "BasePlate",
     "name": "G17/19 baseplate",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto G17/19 baseplate. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1TdLDaAEuM3PInjxIp8qQkfEWYXA81YUl&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1uT-tRM8VVqTjY4V0_HuAnuOnRONcp1x7&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1H-TOMzcNjzx_ve3raQ0DKSDx5fXEu9hf&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1OWrOI9oUt6jhPd6zKyxZlmilHTSmeAwF&sz=w1200"
+      "assets/studio/G17-19-baseplate_01.jpg",
+      "assets/studio/G17-19-baseplate_02.jpg",
+      "assets/studio/G17-19-baseplate_03.jpg",
+      "assets/studio/G17-19-baseplate_04.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1TdLDaAEuM3PInjxIp8qQkfEWYXA81YUl/view",
@@ -191,16 +231,22 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1TdLDaAEuM3PInjxIp8qQkfEWYXA81YUl&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1uT-tRM8VVqTjY4V0_HuAnuOnRONcp1x7&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1H-TOMzcNjzx_ve3raQ0DKSDx5fXEu9hf&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1OWrOI9oUt6jhPd6zKyxZlmilHTSmeAwF&sz=w1200"
+    ]
   },
   {
     "id": "NA-011",
     "category": "EspejosGrabados",
     "name": "Glock",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto Glock. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1U4rhp3dRKt-4XW1nRtcUCwBxqBfiuoBa&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1jf0gt2p1PkzgV6qfDn88BwAglFF6NTKA&sz=w1200"
+      "assets/studio/Glock_01.jpg",
+      "assets/studio/Glock_02.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1U4rhp3dRKt-4XW1nRtcUCwBxqBfiuoBa/view",
@@ -208,16 +254,20 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1U4rhp3dRKt-4XW1nRtcUCwBxqBfiuoBa&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1jf0gt2p1PkzgV6qfDn88BwAglFF6NTKA&sz=w1200"
+    ]
   },
   {
     "id": "NA-012",
     "category": "EspejosGrabados",
     "name": "MP7",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto MP7. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1EsUhXq6o2_BxQmMy0TDUxU4znqoHKFTr&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1YIaIELfJRhFIgZ1zsT4KQZPAUQ6JzCPk&sz=w1200"
+      "assets/studio/MP7_01.jpg",
+      "assets/studio/MP7_02.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1EsUhXq6o2_BxQmMy0TDUxU4znqoHKFTr/view",
@@ -225,18 +275,22 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1EsUhXq6o2_BxQmMy0TDUxU4znqoHKFTr&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1YIaIELfJRhFIgZ1zsT4KQZPAUQ6JzCPk&sz=w1200"
+    ]
   },
   {
     "id": "NA-013",
     "category": "Parches",
     "name": "Parches",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto Parches. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1FTy_o5y7PQTEFMhFC6IXNLsx_iW82L1a&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1MOZWz9TgRcRC1VfHcfohox7klIT6kOoo&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1rwLf2VXDKiMYOlAW4ugfagLyu_LS99wb&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1-4GOz-oNjdLZ7GqVAgM6nTH5LeSeK86p&sz=w1200"
+      "assets/studio/Parches_01.jpg",
+      "assets/studio/Parches_02.jpg",
+      "assets/studio/Parches_03.jpg",
+      "assets/studio/Parches_04.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1FTy_o5y7PQTEFMhFC6IXNLsx_iW82L1a/view",
@@ -246,17 +300,23 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1FTy_o5y7PQTEFMhFC6IXNLsx_iW82L1a&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1MOZWz9TgRcRC1VfHcfohox7klIT6kOoo&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1rwLf2VXDKiMYOlAW4ugfagLyu_LS99wb&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1-4GOz-oNjdLZ7GqVAgM6nTH5LeSeK86p&sz=w1200"
+    ]
   },
   {
     "id": "NA-014",
     "category": "Otros",
     "name": "Karambit",
-    "description": "Fotografías del producto original. Consulta materiales, acabados, medidas, compatibilidad y disponibilidad por Instagram.",
+    "description": "Fotografías reales del producto Karambit. Consulta materiales, colores, compatibilidad y disponibilidad antes de pedir.",
     "images": [
-      "https://drive.google.com/thumbnail?id=1dNUSN0QI54S0OywDwzYL09ZruCORYZ8p&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1ZnzH3JScHdVNcKY0eKVhJFC15wHJ7Xj0&sz=w1200",
-      "https://drive.google.com/thumbnail?id=1X1Tqe5SpdNIcjgdvTQmmzHXgEQ9XacGH&sz=w1200"
+      "assets/studio/Karambit_01.jpg",
+      "assets/studio/Karambit_02.jpg",
+      "assets/studio/Karambit_03.jpg"
     ],
     "image_files": [
       "https://drive.google.com/file/d/1dNUSN0QI54S0OywDwzYL09ZruCORYZ8p/view",
@@ -265,6 +325,11 @@
     ],
     "availability": "consultar",
     "vinted_url": "",
-    "details": ""
+    "details": "",
+    "original_drive_photos": [
+      "https://drive.google.com/thumbnail?id=1dNUSN0QI54S0OywDwzYL09ZruCORYZ8p&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1ZnzH3JScHdVNcKY0eKVhJFC15wHJ7Xj0&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1X1Tqe5SpdNIcjgdvTQmmzHXgEQ9XacGH&sz=w1200"
+    ]
   }
 ]
