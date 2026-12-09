@@ -42,3 +42,149 @@ nav a:hover,.count,.ref,.eyebrow,.availability,.availability a{color:var(--accen
 .footer{color:#96908c}
 @media(max-width:850px){.hero .wrap.hero-layout{grid-template-columns:1fr;padding-top:64px;padding-bottom:60px}.hero-visual{min-height:300px}.benefits-grid{gap:20px}}
 @media(max-width:600px){.hero h1{font-size:clamp(40px,10vw,61px);letter-spacing:-1.8px}.hero .wrap.hero-layout{gap:25px;padding-top:58px}.hero-visual{min-height:230px}.benefits-grid{grid-template-columns:1fr;gap:12px;padding-top:37px;padding-bottom:36px}.benefits h3{margin:5px 0}.benefits p{margin:6px 0 14px}.catalog{padding-top:46px}.section-title h2{font-size:32px}.brand{font-size:17px}.brand .target-icon{font-size:22px;margin-right:2px}}
+
+/* Photo cards: full-bleed images and in-page image viewer */
+.photo{
+  display:block;
+  width:100%;
+  aspect-ratio:1 / 1;
+  padding:0;
+  margin:0;
+  border:0;
+  border-radius:0;
+  overflow:hidden;
+  cursor:zoom-in;
+  background:#f6f5f2;
+  appearance:none;
+}
+.photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  padding:0!important;
+  margin:0;
+  object-fit:cover!important;
+  object-position:center;
+  filter:none;
+  transition:transform .28s ease;
+}
+.item:hover .photo img{transform:scale(1.025);filter:none}
+.photo:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.view-gallery{
+  appearance:none;
+  color:var(--accent);
+  background:none;
+  border:0;
+  padding:0;
+  font:700 11px 'DM Sans',system-ui,sans-serif;
+  letter-spacing:.6px;
+  cursor:pointer;
+  text-align:left;
+}
+.view-gallery:hover{text-decoration:underline;text-underline-offset:4px}
+.availability{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+.availability-text{color:#aea5a0;font-size:10px}
+.vinted-link{font-size:11px}
+body.lightbox-open{overflow:hidden}
+.lightbox[hidden],.lightbox-arrow[hidden]{display:none!important}
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  display:flex;
+  flex-direction:column;
+  background:rgba(5,5,5,.97);
+  color:#fff;
+  padding:clamp(12px,2vw,24px);
+}
+.lightbox-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  max-width:1400px;
+  width:100%;
+  margin:0 auto 10px;
+}
+.lightbox-top strong{
+  display:block;
+  font-size:clamp(16px,2vw,22px);
+  letter-spacing:-.3px;
+}
+#lightbox-count{display:block;color:#ff7b32;font-size:13px;margin-top:3px}
+.lightbox-close,.lightbox-arrow{
+  appearance:none;
+  border:1px solid #625149;
+  background:rgba(19,15,14,.91);
+  color:#fff;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  transition:background .15s;
+}
+.lightbox-close:hover,.lightbox-arrow:hover{background:#ff650c;color:#101010;border-color:#ff650c}
+.lightbox-close{height:44px;width:44px;border-radius:6px;font-size:22px}
+.lightbox-stage{
+  position:relative;
+  display:flex;
+  flex:1 1 auto;
+  min-height:0;
+  width:min(1400px,100%);
+  align-items:center;
+  justify-content:center;
+  margin:auto;
+}
+#lightbox-image{
+  display:block;
+  max-width:100%;
+  max-height:100%;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border-radius:4px;
+  box-shadow:0 12px 55px rgba(0,0,0,.4);
+}
+.lightbox-arrow{
+  position:absolute;
+  top:50%;
+  z-index:2;
+  width:45px;
+  height:54px;
+  transform:translateY(-50%);
+  font-size:19px;
+  border-radius:5px;
+}
+.lightbox-arrow.prev{left:6px}
+.lightbox-arrow.next{right:6px}
+.lightbox-thumbnails{
+  display:flex;
+  flex-shrink:0;
+  gap:10px;
+  align-items:center;
+  justify-content:center;
+  max-width:100%;
+  overflow-x:auto;
+  padding:16px 0 2px;
+}
+.lightbox-thumbnail{
+  width:68px;
+  height:68px;
+  flex:0 0 68px;
+  padding:0;
+  border:2px solid #51433c;
+  border-radius:5px;
+  overflow:hidden;
+  background:#fff;
+  cursor:pointer;
+}
+.lightbox-thumbnail.active{border-color:#ff650c}
+.lightbox-thumbnail img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:600px){
+  .lightbox{padding:10px}
+  .lightbox-stage{width:100%}
+  .lightbox-arrow{width:38px;height:46px}
+  .lightbox-arrow.prev{left:0}
+  .lightbox-arrow.next{right:0}
+  .lightbox-thumbnail{width:55px;height:55px;flex-basis:55px}
+}
