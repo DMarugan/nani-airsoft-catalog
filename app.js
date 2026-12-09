@@ -79,6 +79,9 @@ lightbox.innerHTML = `
   <div id="lightbox-thumbnails" class="lightbox-thumbnails" aria-label="Seleccionar fotografía"></div>`;
 document.body.appendChild(lightbox);
 
+const heroCoverImage = document.querySelector('#hero-cover-image');
+if (heroCoverImage) setOrientedImage(heroCoverImage, 'assets/studio/HRF-MWS_01.jpg', 90);
+
 function displayLightbox() {
   if (!activeGallery) return;
   const { product, index } = activeGallery;
