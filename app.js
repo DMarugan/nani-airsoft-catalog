@@ -224,7 +224,7 @@ function render() {
   }
 }
 
-fetch('products.json')
+fetch('products.json?v=orientacion-20261209')
   .then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); })
   .then(data => {
     products = data;
