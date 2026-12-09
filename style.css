@@ -17,7 +17,7 @@ nav a:hover,.count,.ref,.eyebrow,.availability,.availability a{color:var(--accen
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#110b07}
 .btn.outline{color:#f7f4f2;border-color:#514039}.btn.outline:hover{border-color:var(--accent);color:var(--accent)}
 .hero-visual{position:relative;min-height:390px;border:1px solid #322522;background:linear-gradient(135deg,#211710,#110f0d);box-shadow:0 40px 100px rgba(0,0,0,.4)}
-.hero-photo{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(8,8,8,.12),rgba(8,8,8,.0)),url('https://drive.google.com/thumbnail?id=1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB&sz=w1600');background-position:center;background-size:cover;filter:contrast(1.17) brightness(.77) saturate(.72)}
+.hero-photo{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(8,8,8,.12),rgba(8,8,8,.0)),url('assets/studio/HRF-MWS_01.jpg');background-position:center;background-size:cover;filter:contrast(1.17) brightness(.77) saturate(.72)}
 .hero-visual:before{content:'';position:absolute;z-index:1;inset:0;pointer-events:none;background:radial-gradient(ellipse at 74% 40%,transparent 25%,rgba(12,9,8,.5) 100%)}
 .hero-visual-caption{position:absolute;z-index:2;bottom:15px;left:18px;font-size:10px;font-weight:800;letter-spacing:1.3px;color:#ffe7da;background:rgba(10,9,8,.8);padding:7px 10px}
 .benefits{background:#1b1615;border-bottom:1px solid #382b28}.benefits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;padding-top:56px;padding-bottom:60px}
