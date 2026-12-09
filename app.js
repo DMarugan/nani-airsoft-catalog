@@ -218,8 +218,6 @@ function render() {
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
       footer.append(link);
-    } else {
-      footer.append(make('span', 'availability-text', 'DISPONIBILIDAD: CONSULTAR'));
     }
     body.append(footer);
     article.append(body);
@@ -227,7 +225,7 @@ function render() {
   }
 }
 
-fetch('products.json?v=orientacion-20261209')
+fetch('products.json?v=admin-brand-20261209')
   .then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); })
   .then(data => {
     products = data;
