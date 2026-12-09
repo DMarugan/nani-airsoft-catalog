@@ -17,9 +17,10 @@ function render(){
   const body=el('div','details');
   body.append(el('div','ref',p.id+' / '+p.category),el('h3','',p.name),el('p','desc',p.description));
   const thumbs=el('div','gallery');
-  p.images.forEach((url,i)=>{const b=el('button','gallery-thumb'+(i===0?' active':''));b.type='button';b.title='Ver foto '+(i+1)+' de '+p.name;const img=el('img');img.src=url;img.loading='lazy';img.alt='Vista '+(i+1);b.append(img);b.onclick=()=>{main.src=url;photo.href=original(i);thumbs.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))};thumbs.append(b)});
+  p.images.forEach((url,i)=>{const b=el('button','gallery-thumb'+(i===0?' active':''));b.type='button';b.title='Ver foto '+(i+1)+' de '+p.name;const img=el('img');img.src=url;img.loading='lazy';img.alt='Vista '+(i+1);b.append(img);b.onclick=()=>{main.src=url;photo.href=original(i);foot.querySelector('a[data-photo-link]')?.setAttribute('href',original(i));thumbs.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b))};thumbs.append(b)});
   body.append(thumbs);
   const foot=el('div','availability');
+  const view=el('a','', 'VER FOTO ORIGINAL ↗');view.href=original(0);view.dataset.photoLink='1';view.target='_blank';view.rel='noopener noreferrer';foot.append(view);foot.append(document.createTextNode('  ·  '));
   if(p.vinted_url&&/^https:\/\/(www\.)?vinted\./i.test(p.vinted_url)){const a=el('a','', 'VER EN VINTED ↗');a.href=p.vinted_url;a.target='_blank';a.rel='noopener noreferrer';foot.append(a)}
   else foot.textContent='DISPONIBILIDAD: CONSULTAR POR INSTAGRAM';
   body.append(foot);article.append(body);root.append(article);
