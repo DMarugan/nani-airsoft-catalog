@@ -11,6 +11,56 @@ let selectedCategory = 'Todos';
 let activeGallery = null;
 let focusBeforeGallery = null;
 
+/**
+ * The studio JPEG export discarded the source EXIF orientation.
+ * Restore it in the browser to the PIXELS (not a CSS transform), so previews,
+ * thumbnails and the full-size modal have the correct natural dimensions.
+ * All images live on this GitHub Pages origin: no Drive login or CORS dependency.
+ */
+const orientedPhotoCache = new Map();
+function orientedPhotoUrl(source, degrees = 0) {
+  const angle = ((Number(degrees) % 360) + 360) % 360;
+  if (!angle) return Promise.resolve(source);
+  const key = source + '#' + angle;
+  if (orientedPhotoCache.has(key)) return orientedPhotoCache.get(key);
+  const task = new Promise(resolve => {
+    const original = new Image();
+    original.onload = () => {
+      try {
+        const w = original.naturalWidth;
+        const h = original.naturalHeight;
+        const swap = angle === 90 || angle === 270;
+        const canvas = document.createElement('canvas');
+        canvas.width = swap ? h : w;
+        canvas.height = swap ? w : h;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) { resolve(source); return; }
+        ctx.translate(canvas.width / 2, canvas.height / 2);
+        ctx.rotate(angle * Math.PI / 180);
+        ctx.drawImage(original, -w / 2, -h / 2);
+        resolve(canvas.toDataURL('image/jpeg', 0.94));
+      } catch (error) {
+        console.warn('No se pudo corregir la orientación:', source, error);
+        resolve(source);
+      }
+    };
+    original.onerror = () => resolve(source);
+    original.src = source;
+  });
+  orientedPhotoCache.set(key, task);
+  return task;
+}
+function setOrientedImage(element, source, degrees = 0) {
+  const token = (Number(element.dataset.orientationRequest || 0) + 1);
+  element.dataset.orientationRequest = String(token);
+  element.removeAttribute('src');
+  orientedPhotoUrl(source, degrees).then(url => {
+    if (element.isConnected && element.dataset.orientationRequest === String(token)) {
+      element.src = url;
+    }
+  });
+}
+
 const lightbox = make('div', 'lightbox');
 lightbox.setAttribute('role', 'dialog');
 lightbox.setAttribute('aria-modal', 'true');
@@ -33,7 +83,7 @@ function displayLightbox() {
   if (!activeGallery) return;
   const { product, index } = activeGallery;
   const image = $('#lightbox-image');
-  image.src = product.images[index];
+  setOrientedImage(image, product.images[index], product.rotations?.[index] ?? 0);
   image.alt = product.name + ' — fotografía ' + (index + 1);
   $('#lightbox-title').textContent = product.name;
   $('#lightbox-count').textContent = (index + 1) + ' / ' + product.images.length;
@@ -45,7 +95,7 @@ function displayLightbox() {
     button.setAttribute('aria-label', 'Mostrar fotografía ' + (i + 1));
     button.setAttribute('aria-pressed', String(i === index));
     const thumbnail = make('img');
-    thumbnail.src = source;
+    setOrientedImage(thumbnail, source, product.rotations?.[i] ?? 0);
     thumbnail.alt = '';
     button.append(thumbnail);
     button.addEventListener('click', () => { activeGallery.index = i; displayLightbox(); });
@@ -115,7 +165,7 @@ function render() {
     photo.title = 'Ampliar fotos de ' + product.name;
     photo.setAttribute('aria-label', 'Abrir galería de ' + product.name);
     const main = make('img');
-    main.src = product.images[0];
+    setOrientedImage(main, product.images[0], product.rotations?.[0] ?? 0);
     main.alt = 'Foto de ' + product.name;
     main.loading = 'lazy';
     main.decoding = 'async';
@@ -138,13 +188,13 @@ function render() {
       button.title = 'Vista ' + (index + 1) + ' de ' + product.name;
       button.setAttribute('aria-label', button.title);
       const thumb = make('img');
-      thumb.src = src;
+      setOrientedImage(thumb, src, product.rotations?.[index] ?? 0);
       thumb.alt = '';
       thumb.loading = 'lazy';
       button.append(thumb);
       button.addEventListener('click', () => {
         activeIndex = index;
-        main.src = src;
+        setOrientedImage(main, src, product.rotations?.[index] ?? 0);
         thumbs.querySelectorAll('button').forEach(b =>
           b.classList.toggle('active', b === button)
         );
