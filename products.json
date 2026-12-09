@@ -1,21 +1,65 @@
 [
   {
     "id": "NA-001",
-    "name": "Handstop compacto",
-    "category": "Grips y handstops",
-    "description": "Handstop de perfil compacto, orientado a personalización estética. Medidas y compatibilidad por confirmar.",
-    "images": [],
+    "category": "Handstops",
+    "name": "TigerClaw",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1NKaOjcG5mBbk391MxtKiPDBfLlyU2xKS&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1JbcH9KvCXtWS8rfQrwCe5sZZcc_Bwcky&sz=w1200",
+      "https://drive.google.com/thumbnail?id=17CNcRNXKAR7uiW3etqDlrDgrD5HX1z55&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1-71lHv4MF2sorTe0AD0TTT_EfDTWN9UW&sz=w1200",
+      "https://drive.google.com/thumbnail?id=15KQVSoo2z8piqt3R-80QxsXj0nqrACAp&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1ZfNTcIyqu2zuXsNwcA7dNRb4G8Nq6Q1m&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1z1qTDv0W_trOjZPnMBHV2LVfSzi-KXXi&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1BgU25W3CcYbeLAmt_T8SqvW3rVHamMCG&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1ddXrsHA6fslzK8SuxRwZPLw8Cmbcn-FB&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1AMfOgcNjAUdUAv5WBP0tlctxp09YDSiN&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1wVpII_bXChJZ1WpY76qThspqEVNX6iN-&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1suzn6KEt8g45uamRbvd66Nq7dSFBbjoz&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Qo478goegV7RKsteQg-GmgkUV_DuNE00&sz=w1200",
+      "https://drive.google.com/thumbnail?id=17mKdzmGOVP7pO6qNdURkWDtHfTXFARtX&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1NKaOjcG5mBbk391MxtKiPDBfLlyU2xKS/view",
+      "https://drive.google.com/file/d/1JbcH9KvCXtWS8rfQrwCe5sZZcc_Bwcky/view",
+      "https://drive.google.com/file/d/17CNcRNXKAR7uiW3etqDlrDgrD5HX1z55/view",
+      "https://drive.google.com/file/d/1-71lHv4MF2sorTe0AD0TTT_EfDTWN9UW/view",
+      "https://drive.google.com/file/d/15KQVSoo2z8piqt3R-80QxsXj0nqrACAp/view",
+      "https://drive.google.com/file/d/1ZfNTcIyqu2zuXsNwcA7dNRb4G8Nq6Q1m/view",
+      "https://drive.google.com/file/d/1z1qTDv0W_trOjZPnMBHV2LVfSzi-KXXi/view",
+      "https://drive.google.com/file/d/1BgU25W3CcYbeLAmt_T8SqvW3rVHamMCG/view",
+      "https://drive.google.com/file/d/1ddXrsHA6fslzK8SuxRwZPLw8Cmbcn-FB/view",
+      "https://drive.google.com/file/d/1AMfOgcNjAUdUAv5WBP0tlctxp09YDSiN/view",
+      "https://drive.google.com/file/d/1wVpII_bXChJZ1WpY76qThspqEVNX6iN-/view",
+      "https://drive.google.com/file/d/1suzn6KEt8g45uamRbvd66Nq7dSFBbjoz/view",
+      "https://drive.google.com/file/d/1Qo478goegV7RKsteQg-GmgkUV_DuNE00/view",
+      "https://drive.google.com/file/d/17mKdzmGOVP7pO6qNdURkWDtHfTXFARtX/view"
+    ],
     "availability": "consultar",
     "vinted_url": "",
     "details": ""
   },
   {
     "id": "NA-002",
-    "name": "Grip de empuñadura",
-    "category": "Grips y handstops",
-    "description": "Empuñadura texturizada. Variantes de diseño y compatibilidad pendientes de confirmar.",
+    "category": "Magwells",
+    "name": "HRF MWS",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7245.JPG"
+      "https://drive.google.com/thumbnail?id=1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1g7Me-DjdcMKC5ByhLt4zRKlooY6rpanb&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1BsXVmxNPnGwJdzU0X5KfEsKpsIquBXhw&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1CEvV9305LnY5wgxx9e69dmcfXaFDCbWj&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1NmZAMfET62x9AenzloHD2L6ukqWRDJ2R&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1c4NGnt0F3ZczVhDsoCkkNjs6iXApysIB/view",
+      "https://drive.google.com/file/d/1g7Me-DjdcMKC5ByhLt4zRKlooY6rpanb/view",
+      "https://drive.google.com/file/d/1_IK7wmFP2MnmDD_1EWfbhHpT5JUsugGn/view",
+      "https://drive.google.com/file/d/1BsXVmxNPnGwJdzU0X5KfEsKpsIquBXhw/view",
+      "https://drive.google.com/file/d/1CEvV9305LnY5wgxx9e69dmcfXaFDCbWj/view",
+      "https://drive.google.com/file/d/1NmZAMfET62x9AenzloHD2L6ukqWRDJ2R/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -23,11 +67,18 @@
   },
   {
     "id": "NA-003",
-    "name": "Marco de base de cargador",
-    "category": "Accesorios 3D",
-    "description": "Pieza de contorno rectangular para personalización. Comprobar dimensiones y ajuste antes de usar.",
+    "category": "Silenciadores",
+    "name": "HUXWRX",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7251.JPG"
+      "https://drive.google.com/thumbnail?id=1bBwj5Iwrkn20ROvj6GSAL3U6OQecVRee&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1wwHmtq33_Wyl__Ozx6uSxK87Vy3SN5h6&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1mkQTiptUVIHLY5hcGchwxfJvRb64Uz0B&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1bBwj5Iwrkn20ROvj6GSAL3U6OQecVRee/view",
+      "https://drive.google.com/file/d/1wwHmtq33_Wyl__Ozx6uSxK87Vy3SN5h6/view",
+      "https://drive.google.com/file/d/1mkQTiptUVIHLY5hcGchwxfJvRb64Uz0B/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -35,11 +86,30 @@
   },
   {
     "id": "NA-004",
-    "name": "Pieza frontal modular",
-    "category": "Accesorios 3D",
-    "description": "Conjunto de piezas pequeñas con acabado texturizado. Características pendientes de ampliar.",
+    "category": "Silenciadores",
+    "name": "SIGX",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7240.JPG"
+      "https://drive.google.com/thumbnail?id=1VL6jhecyKVbNtBGSX-ujL8s6JpORM76Q&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1w2kx_tYcDa6o3Shejy8IivzplbalNr2P&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1eWwgIP3_gddKTMz08TFc9e4AWWkPwQq2&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1wvqMpdADjLIiuZ89p8O9cXS-vqE70H_h&sz=w1200",
+      "https://drive.google.com/thumbnail?id=191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1dHDZddXRm4XdIXuOITl-cicXSV1oRLX-&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1n4vLetf4atKnG-Qoi2lzgVf9WS3Hnz49&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1XzVVlH-Qg9fPTfHCohDtjbL6z6Oc1Cs6&sz=w1200",
+      "https://drive.google.com/thumbnail?id=18grxsw-fYv0f2gJEpMbsyg1P0J9AmRM3&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1VL6jhecyKVbNtBGSX-ujL8s6JpORM76Q/view",
+      "https://drive.google.com/file/d/1w2kx_tYcDa6o3Shejy8IivzplbalNr2P/view",
+      "https://drive.google.com/file/d/1eWwgIP3_gddKTMz08TFc9e4AWWkPwQq2/view",
+      "https://drive.google.com/file/d/1wvqMpdADjLIiuZ89p8O9cXS-vqE70H_h/view",
+      "https://drive.google.com/file/d/191IWxOxT3DY11XsIN0FZWiU8uHnHVGEm/view",
+      "https://drive.google.com/file/d/1dHDZddXRm4XdIXuOITl-cicXSV1oRLX-/view",
+      "https://drive.google.com/file/d/1n4vLetf4atKnG-Qoi2lzgVf9WS3Hnz49/view",
+      "https://drive.google.com/file/d/1XzVVlH-Qg9fPTfHCohDtjbL6z6Oc1Cs6/view",
+      "https://drive.google.com/file/d/18grxsw-fYv0f2gJEpMbsyg1P0J9AmRM3/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -47,11 +117,36 @@
   },
   {
     "id": "NA-005",
-    "name": "Accesorio cilíndrico arena · corto",
-    "category": "Accesorios 3D",
-    "description": "Diseño cilíndrico de acabado arena. Uso decorativo y medidas por confirmar.",
+    "category": "Silenciadores",
+    "name": "KAC",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7479.JPG"
+      "https://drive.google.com/thumbnail?id=1TAuptpWc5mkSI3FiJqnpjJVH-8K3XZSV&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1G65EEsYc2gVC2gBr5b38TvfGFBITe4Jx&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Anh7CA6-Z1oiFwHLUKz-MpLjSBuVJFRI&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1F8cXzd-8CrJhIZZolLop3sl0Ze496XGf&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1iLoiGmfnVSl6FDOd5dySsAQg7wRoFVdI&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1M3C2uANSrEQHJg9yLBBoxXtC1IMMAj6R&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1SAEIAg7dE22zCQrGaYzE2X_T33zARfHX&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1_EaBDlf8u2Bpve576l3hv7irc9jm90ws&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1OeKs0BBXrUdf6vgDdUjAWegLIj8vIVD_&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1aKRbX0lv7lLt-Bym2FVTh2-XjqzZyiDV&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1xLJC4KsmDsZir1BvXqrv-7Yk6WoRYS20&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Rvz1W218_nDoRKAaaDW_Xg9tKyr0f1Xn&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1TAuptpWc5mkSI3FiJqnpjJVH-8K3XZSV/view",
+      "https://drive.google.com/file/d/1G65EEsYc2gVC2gBr5b38TvfGFBITe4Jx/view",
+      "https://drive.google.com/file/d/1Anh7CA6-Z1oiFwHLUKz-MpLjSBuVJFRI/view",
+      "https://drive.google.com/file/d/1F8cXzd-8CrJhIZZolLop3sl0Ze496XGf/view",
+      "https://drive.google.com/file/d/1iLoiGmfnVSl6FDOd5dySsAQg7wRoFVdI/view",
+      "https://drive.google.com/file/d/1M3C2uANSrEQHJg9yLBBoxXtC1IMMAj6R/view",
+      "https://drive.google.com/file/d/1SAEIAg7dE22zCQrGaYzE2X_T33zARfHX/view",
+      "https://drive.google.com/file/d/1_EaBDlf8u2Bpve576l3hv7irc9jm90ws/view",
+      "https://drive.google.com/file/d/1OeKs0BBXrUdf6vgDdUjAWegLIj8vIVD_/view",
+      "https://drive.google.com/file/d/1aKRbX0lv7lLt-Bym2FVTh2-XjqzZyiDV/view",
+      "https://drive.google.com/file/d/1xLJC4KsmDsZir1BvXqrv-7Yk6WoRYS20/view",
+      "https://drive.google.com/file/d/1Rvz1W218_nDoRKAaaDW_Xg9tKyr0f1Xn/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -59,11 +154,20 @@
   },
   {
     "id": "NA-006",
-    "name": "Accesorio cilíndrico arena · estriado",
-    "category": "Accesorios 3D",
-    "description": "Variante cilíndrica estriada con acabado arena. Consulta detalles de cada versión.",
+    "category": "Silenciadores",
+    "name": "MantaSleeve",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7484.JPG"
+      "https://drive.google.com/thumbnail?id=143HBA0s4GskfGh3fdJyUIuh_T7Jwl33z&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1_gzE7rWci3XWZ4c_kSO3KJ-iiqcQc5ag&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1GkFRNOJCcDkPZZeUc1-euAi1FFVDbq3k&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1vwE9J5anxL0lU9XsuIM5wFDrpe1a5Jkn&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/143HBA0s4GskfGh3fdJyUIuh_T7Jwl33z/view",
+      "https://drive.google.com/file/d/1_gzE7rWci3XWZ4c_kSO3KJ-iiqcQc5ag/view",
+      "https://drive.google.com/file/d/1GkFRNOJCcDkPZZeUc1-euAi1FFVDbq3k/view",
+      "https://drive.google.com/file/d/1vwE9J5anxL0lU9XsuIM5wFDrpe1a5Jkn/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -71,11 +175,18 @@
   },
   {
     "id": "NA-007",
-    "name": "Accesorio cilíndrico negro · compacto",
-    "category": "Accesorios 3D",
-    "description": "Pieza cilíndrica compacta con relieve exterior. Información adicional pendiente.",
+    "category": "Silenciadores",
+    "name": "BlueCan",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7488.JPG"
+      "https://drive.google.com/thumbnail?id=1y8TpNRmBfL9xz9si-sxguA2_siUufkDz&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1Q8JtuGt4J0O1Ce0wS-f6qDnlJgL2R0H6&sz=w1200",
+      "https://drive.google.com/thumbnail?id=12Z15QWWqDsYQ8Ovjk_ncUFQRFNRCl5Ov&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1y8TpNRmBfL9xz9si-sxguA2_siUufkDz/view",
+      "https://drive.google.com/file/d/1Q8JtuGt4J0O1Ce0wS-f6qDnlJgL2R0H6/view",
+      "https://drive.google.com/file/d/12Z15QWWqDsYQ8Ovjk_ncUFQRFNRCl5Ov/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -83,11 +194,16 @@
   },
   {
     "id": "NA-008",
-    "name": "Accesorio cilíndrico azul",
-    "category": "Accesorios 3D",
-    "description": "Modelo cilíndrico en acabado azul para recreación visual. Consultar variantes.",
+    "category": "Silenciadores",
+    "name": "MonsterCan",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7491.JPG"
+      "https://drive.google.com/thumbnail?id=1MSxoklMdRXlMhx4EhATK9oJm_0lTHOak&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1oRnCarUoSWqmt-dUs-Uqya1Up7-MEtOw&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1MSxoklMdRXlMhx4EhATK9oJm_0lTHOak/view",
+      "https://drive.google.com/file/d/1oRnCarUoSWqmt-dUs-Uqya1Up7-MEtOw/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -95,11 +211,18 @@
   },
   {
     "id": "NA-009",
-    "name": "Accesorio cilíndrico negro · modular",
-    "category": "Accesorios 3D",
-    "description": "Cuerpo cilíndrico de varias piezas, destinado a exhibición o personalización estética.",
+    "category": "Pistolete",
+    "name": "Pistolete",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7495.JPG"
+      "https://drive.google.com/thumbnail?id=10uNcL-DjiA739XuKjxbazq6pJ-Wr67rW&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1linDsBPhlpV2BbP7rtyBWj-hI7oRbT_s&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1yXRktk0XuV5Z2_3AGVJpq8WmT1pmyY1G&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/10uNcL-DjiA739XuKjxbazq6pJ-Wr67rW/view",
+      "https://drive.google.com/file/d/1linDsBPhlpV2BbP7rtyBWj-hI7oRbT_s/view",
+      "https://drive.google.com/file/d/1yXRktk0XuV5Z2_3AGVJpq8WmT1pmyY1G/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -107,11 +230,22 @@
   },
   {
     "id": "NA-010",
-    "name": "Accesorio cilíndrico negro · cónico",
-    "category": "Accesorios 3D",
-    "description": "Pieza de perfil cónico en acabado negro. Dimensiones pendientes de completar.",
+    "category": "BasePlate",
+    "name": "G17/19 baseplate",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7500.JPG"
+      "https://drive.google.com/thumbnail?id=1uT-tRM8VVqTjY4V0_HuAnuOnRONcp1x7&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1H-TOMzcNjzx_ve3raQ0DKSDx5fXEu9hf&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1L42mdWqEYM_Erk-2UVRjV_ISFldT-ly5&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1OWrOI9oUt6jhPd6zKyxZlmilHTSmeAwF&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1TdLDaAEuM3PInjxIp8qQkfEWYXA81YUl&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1uT-tRM8VVqTjY4V0_HuAnuOnRONcp1x7/view",
+      "https://drive.google.com/file/d/1H-TOMzcNjzx_ve3raQ0DKSDx5fXEu9hf/view",
+      "https://drive.google.com/file/d/1L42mdWqEYM_Erk-2UVRjV_ISFldT-ly5/view",
+      "https://drive.google.com/file/d/1OWrOI9oUt6jhPd6zKyxZlmilHTSmeAwF/view",
+      "https://drive.google.com/file/d/1TdLDaAEuM3PInjxIp8qQkfEWYXA81YUl/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -119,11 +253,20 @@
   },
   {
     "id": "NA-011",
-    "name": "Accesorio tubular bicolor",
-    "category": "Accesorios 3D",
-    "description": "Cuerpo tubular de dos tonos documentado en distintas vistas fotográficas.",
+    "category": "EspejosGrabados",
+    "name": "Glock",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7267.JPG"
+      "https://drive.google.com/thumbnail?id=1jf0gt2p1PkzgV6qfDn88BwAglFF6NTKA&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1oTqBS7Ip_Go_HDK8mv13UJ3KwgGwkj9e&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1ijbw_V7ZZ95Js1yKMD8IVqcogN10CK7W&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1U4rhp3dRKt-4XW1nRtcUCwBxqBfiuoBa&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1jf0gt2p1PkzgV6qfDn88BwAglFF6NTKA/view",
+      "https://drive.google.com/file/d/1oTqBS7Ip_Go_HDK8mv13UJ3KwgGwkj9e/view",
+      "https://drive.google.com/file/d/1ijbw_V7ZZ95Js1yKMD8IVqcogN10CK7W/view",
+      "https://drive.google.com/file/d/1U4rhp3dRKt-4XW1nRtcUCwBxqBfiuoBa/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -131,11 +274,24 @@
   },
   {
     "id": "NA-012",
-    "name": "Parche metálico · lámina técnica",
-    "category": "Parches grabados",
-    "description": "Diseño de placa grabada con motivos gráficos. Material y opciones por confirmar.",
+    "category": "EspejosGrabados",
+    "name": "MP7",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7260.JPG"
+      "https://drive.google.com/thumbnail?id=1DEMb_Pwmb3WTuTnLsp7cI4hPNj0izUwA&sz=w1200",
+      "https://drive.google.com/thumbnail?id=10-LTZTE_p3_hrpS1ZUXLwH_Q7XeJebov&sz=w1200",
+      "https://drive.google.com/thumbnail?id=18wJo9X_2nDHBFwNpkF6HMQzEerGRnLVv&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1YIaIELfJRhFIgZ1zsT4KQZPAUQ6JzCPk&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1rlob9kaOPmk-AkEhQ5DJ-NiFPXswsTw0&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1EsUhXq6o2_BxQmMy0TDUxU4znqoHKFTr&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1DEMb_Pwmb3WTuTnLsp7cI4hPNj0izUwA/view",
+      "https://drive.google.com/file/d/10-LTZTE_p3_hrpS1ZUXLwH_Q7XeJebov/view",
+      "https://drive.google.com/file/d/18wJo9X_2nDHBFwNpkF6HMQzEerGRnLVv/view",
+      "https://drive.google.com/file/d/1YIaIELfJRhFIgZ1zsT4KQZPAUQ6JzCPk/view",
+      "https://drive.google.com/file/d/1rlob9kaOPmk-AkEhQ5DJ-NiFPXswsTw0/view",
+      "https://drive.google.com/file/d/1EsUhXq6o2_BxQmMy0TDUxU4znqoHKFTr/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -143,11 +299,22 @@
   },
   {
     "id": "NA-013",
-    "name": "Parches y placas personalizadas",
-    "category": "Parches grabados",
-    "description": "Selección de placas grabadas con diferentes motivos. Consultar disponibilidad.",
+    "category": "Parches",
+    "name": "Parches",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7506.JPG"
+      "https://drive.google.com/thumbnail?id=1-4GOz-oNjdLZ7GqVAgM6nTH5LeSeK86p&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1FTy_o5y7PQTEFMhFC6IXNLsx_iW82L1a&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1MOZWz9TgRcRC1VfHcfohox7klIT6kOoo&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1JfBGoxqZKDklPVIuGSUTuw1L5fOmjDnS&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1rwLf2VXDKiMYOlAW4ugfagLyu_LS99wb&sz=w1200"
+    ],
+    "image_files": [
+      "https://drive.google.com/file/d/1-4GOz-oNjdLZ7GqVAgM6nTH5LeSeK86p/view",
+      "https://drive.google.com/file/d/1FTy_o5y7PQTEFMhFC6IXNLsx_iW82L1a/view",
+      "https://drive.google.com/file/d/1MOZWz9TgRcRC1VfHcfohox7klIT6kOoo/view",
+      "https://drive.google.com/file/d/1JfBGoxqZKDklPVIuGSUTuw1L5fOmjDnS/view",
+      "https://drive.google.com/file/d/1rwLf2VXDKiMYOlAW4ugfagLyu_LS99wb/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
@@ -155,93 +322,18 @@
   },
   {
     "id": "NA-014",
-    "name": "Accesorio de sujeción textil",
-    "category": "Accesorios textiles",
-    "description": "Accesorio de cinta y cordón de tono arena. Especificaciones por completar.",
-    "images": [],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-015",
-    "name": "Pieza decorativa angular · camuflaje",
-    "category": "Accesorios 3D",
-    "description": "Pieza de perfil angular con acabado multicolor. Uso y compatibilidad por confirmar.",
+    "category": "Otros",
+    "name": "Karambit",
+    "description": "Consulta las fotografías del producto. Materiales, medidas y compatibilidad por confirmar.",
     "images": [
-      "assets/IMG_7272.JPG"
+      "https://drive.google.com/thumbnail?id=1ZnzH3JScHdVNcKY0eKVhJFC15wHJ7Xj0&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1X1Tqe5SpdNIcjgdvTQmmzHXgEQ9XacGH&sz=w1200",
+      "https://drive.google.com/thumbnail?id=1dNUSN0QI54S0OywDwzYL09ZruCORYZ8p&sz=w1200"
     ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-016",
-    "name": "Pieza decorativa angular · oscura",
-    "category": "Accesorios 3D",
-    "description": "Variante angular con acabado oscuro y relieve visible.",
-    "images": [
-      "assets/IMG_7235.JPG"
-    ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-017",
-    "name": "Pieza estilizada de exhibición",
-    "category": "Accesorios 3D",
-    "description": "Objeto de perfil curvo, orientado a coleccionismo y fotografía; sin función de corte.",
-    "images": [
-      "assets/prod-01616.jpg"
-    ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-018",
-    "name": "Inserto texturizado en tres piezas",
-    "category": "Accesorios 3D",
-    "description": "Conjunto de insertos de superficie rugosa para proyectos de personalización.",
-    "images": [
-      "assets/prod-01624.jpg"
-    ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-019",
-    "name": "Base compacta de accesorio",
-    "category": "Accesorios 3D",
-    "description": "Componente compacto de geometría rectangular. Medidas y uso por confirmar.",
-    "images": [
-      "assets/prod-01628.jpg"
-    ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-020",
-    "name": "Pieza angular acabado envejecido",
-    "category": "Accesorios 3D",
-    "description": "Diseño angular de apariencia envejecida con relieve y detalles de color.",
-    "images": [
-      "assets/prod-01630.jpg"
-    ],
-    "availability": "consultar",
-    "vinted_url": "",
-    "details": ""
-  },
-  {
-    "id": "NA-021",
-    "name": "Pieza cilíndrica acabado envejecido",
-    "category": "Accesorios 3D",
-    "description": "Componente pequeño con textura de aspecto envejecido. Características por completar.",
-    "images": [
-      "assets/prod-01633.jpg"
+    "image_files": [
+      "https://drive.google.com/file/d/1ZnzH3JScHdVNcKY0eKVhJFC15wHJ7Xj0/view",
+      "https://drive.google.com/file/d/1X1Tqe5SpdNIcjgdvTQmmzHXgEQ9XacGH/view",
+      "https://drive.google.com/file/d/1dNUSN0QI54S0OywDwzYL09ZruCORYZ8p/view"
     ],
     "availability": "consultar",
     "vinted_url": "",
