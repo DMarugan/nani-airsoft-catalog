@@ -164,7 +164,7 @@ async function save() {
       body: JSON.stringify(payload)
     });
     await loadData();
-    status('Cambios guardados correctamente en GitHub. Se mostrarán en el catálogo al publicarse GitHub Pages.', 'success');
+    status('Cambios guardados en GitHub. La página principal consulta la versión más reciente al abrirse: recárgala para ver las nuevas descripciones.', 'success');
   } catch (error) {
     status(error.message || 'No se pudieron guardar los cambios.', 'error');
   } finally { setBusy(false); }
