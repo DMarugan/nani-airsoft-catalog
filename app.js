@@ -236,7 +236,7 @@ async function fetchLatestProducts() {
     if (!response.ok) throw new Error('GitHub API ' + response.status);
     const file = await response.json();
     if (!file.content || file.encoding !== 'base64') throw new Error('No JSON payload');
-    const binary = atob(file.content.replace(/\\s/g, ''));
+    const binary = atob(file.content.replace(/\s/g, ''));
     const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
     const data = JSON.parse(new TextDecoder().decode(bytes));
     if (!Array.isArray(data)) throw new Error('Invalid product catalog');
