@@ -225,8 +225,31 @@ function render() {
   }
 }
 
-fetch('products.json?v=admin-brand-20261209')
-  .then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); })
+// Read the latest committed products from GitHub, avoiding GitHub Pages CDN cache.
+async function fetchLatestProducts() {
+  const nonce = Date.now();
+  try {
+    const response = await fetch(
+      'https://api.github.com/repos/DMarugan/nani-airsoft-catalog/contents/products.json?ref=main&_=' + nonce,
+      { cache: 'no-store', headers: { 'Accept': 'application/vnd.github+json' } }
+    );
+    if (!response.ok) throw new Error('GitHub API ' + response.status);
+    const file = await response.json();
+    if (!file.content || file.encoding !== 'base64') throw new Error('No JSON payload');
+    const binary = atob(file.content.replace(/\\s/g, ''));
+    const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+    const data = JSON.parse(new TextDecoder().decode(bytes));
+    if (!Array.isArray(data)) throw new Error('Invalid product catalog');
+    return data;
+  } catch (error) {
+    // When the API is unavailable (e.g. rate limit), retain the public static fallback.
+    console.warn('Using public catalogue fallback:', error);
+    const response = await fetch('products.json?_=' + nonce, { cache: 'no-store' });
+    if (!response.ok) throw new Error('No se pudo cargar products.json');
+    return response.json();
+  }
+}
+fetchLatestProducts()
   .then(data => {
     products = data;
     for (const category of ['Todos', ...new Set(products.map(p => p.category))]) {
