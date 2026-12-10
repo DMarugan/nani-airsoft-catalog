@@ -127,7 +127,7 @@ async function login(event) {
   token = supplied;
   el('github-token').value = '';
   setBusy(true);
-  status('Verificando permisos y cargando productos…');
+  status('Comprobando acceso…');
   try {
     const profile = await request('/user');
     const repo = await request('/repos/' + REPO);
@@ -137,10 +137,10 @@ async function login(event) {
     await loadData();
     el('auth-panel').hidden = true;
     el('editor-panel').hidden = false;
-    status('Acceso autorizado: ' + (profile.login || 'GitHub') + '. Puedes editar las fichas.', 'success');
+    status('Acceso concedido.', 'success');
   } catch (error) {
     token = '';
-    status(error.message || 'No se pudo iniciar sesión.', 'error');
+    status('Acceso denegado.', 'error');
   } finally { setBusy(false); }
 }
 async function save() {
