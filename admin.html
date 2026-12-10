@@ -4,25 +4,15 @@
 <title>Administración · NANI AIRSOFT 3D</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=admin-brand-20261209">
-<link rel="stylesheet" href="admin.css?v=1"></head>
+<link rel="stylesheet" href="admin.css?v=2"></head>
 <body>
-<header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><span class="target-icon">⊕</span> NANI AIRSOFT <span>3D</span></a><nav><a href="index.html">VOLVER AL CATÁLOGO ↗</a></nav></div></header>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><span class="target-icon">⊕</span> NANI AIRSOFT <span>3D</span></a></div></header>
 <main class="wrap admin-main">
-<p class="eyebrow">PANEL DE ADMINISTRACIÓN</p><h1 class="admin-heading">Editar catálogo</h1>
-<p class="admin-lead">Gestiona los nombres y las descripciones de tus productos. Los cambios se guardan directamente en GitHub y aparecen en la web al publicarse la nueva versión de GitHub Pages.</p>
-<section class="admin-panel" id="auth-panel">
-<h2>Acceso seguro mediante GitHub</h2>
-<p>Este catálogo está alojado en GitHub Pages, sin servidor de contraseñas. Para editarlo utiliza un <strong>token personal de acceso restringido</strong> de GitHub, autorizado únicamente para este repositorio. No se guarda en el navegador ni en los archivos de la web.</p>
-<ol class="admin-instructions">
-<li>En GitHub, abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">crear un token de acceso específico</a> (Fine-grained).</li>
-<li>En <strong>Repository access</strong>, selecciona solo <strong>DMarugan/nani-airsoft-catalog</strong>.</li>
-<li>En <strong>Repository permissions → Contents</strong>, concede <strong>Read and write</strong>. Elige una fecha de caducidad corta.</li>
-<li>Copia el token y pégalo aquí. No lo compartas con nadie ni lo introduzcas en la página pública del catálogo.</li>
-</ol>
-<form id="login-form">
-<label for="github-token">Token de GitHub</label>
-<input id="github-token" name="github-token" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false" required>
-<button type="submit" class="btn primary" id="login-button">ACCEDER AL EDITOR</button>
+<section class="admin-panel admin-access" id="auth-panel">
+<form id="login-form" autocomplete="off">
+<label for="github-token">Acceso</label>
+<input id="github-token" name="github-token" type="password" placeholder="Credencial" autocomplete="off" autocapitalize="off" spellcheck="false" required aria-label="Credencial de acceso">
+<button type="submit" class="btn primary" id="login-button">ENTRAR</button>
 </form>
 </section>
 <section class="admin-panel editor-panel" id="editor-panel" hidden>
@@ -32,4 +22,4 @@
 <p class="admin-note">Se guardan únicamente los nombres y las descripciones que hayas modificado. No se cambian imágenes, categorías, enlaces ni datos técnicos.</p>
 </section>
 <p id="admin-status" role="status" aria-live="polite"></p>
-</main><script src="admin.js?v=1" defer></script></body></html>
+</main><script src="admin.js?v=2" defer></script></body></html>
